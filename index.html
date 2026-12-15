@@ -1,0 +1,336 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Painel dos GTs | Povos da Floresta</title>
+<style>
+:root{font:16px system-ui,sans-serif;color:#1d2c24;background:#f3f5ee;--line:#e1e7dd;--green:#25664c;--sub:#536359}*{box-sizing:border-box}body{margin:0}.app{display:grid;grid-template-columns:220px 1fr;min-height:100vh}aside{background:#122c25;color:#fff;padding:32px 19px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;line-height:1.12;margin:0 6px 45px}.mark{display:grid;place-items:center;background:#cfe9a7;color:#152c24;width:38px;height:38px;border-radius:11px;flex:none;font-size:24px}.brand small{color:#b7c9bd;font-weight:450;font-size:.78rem}nav{display:grid;gap:7px}button,select{font:inherit}nav button{padding:11px 12px;text-align:left;color:#d7e4da;background:none;border:0;border-radius:9px;cursor:pointer}nav button:hover,nav button[aria-current=true]{background:#305346;color:white}nav i{font-style:normal;display:inline-block;width:26px;color:#cfe9a7}main{width:100%;max-width:1660px;margin:auto;padding:32px clamp(18px,3vw,44px);align-self:start}.top,.split,.heading{display:flex;justify-content:space-between;gap:16px;align-items:center}.top{margin-bottom:19px}.eyebrow{font-size:.72rem;font-weight:750;letter-spacing:.14em;color:var(--green);text-transform:uppercase}select,.refresh{border:1px solid #cdd9cf;border-radius:9px;background:white;color:#244035;padding:8px 12px}.filters{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.filters span{font-size:.85rem;color:var(--sub)}.refresh{cursor:pointer}.hero{background:linear-gradient(112deg,#163a30,#285c46);color:#fff;border-radius:18px;padding:23px 27px;margin-bottom:22px}.hero small{color:#d7ecbc;font-weight:650}.hero h1{font-size:clamp(28px,3vw,42px);line-height:1.08;margin:6px 0 8px;letter-spacing:-.045em}.hero p{margin:0;color:#e2eee4;font-size:.95rem}.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.grid.detail{grid-template-columns:repeat(4,minmax(0,1fr))}.card,.box{border:1px solid var(--line);border-radius:14px;background:#fff;padding:15px}.card{width:100%;text-align:left;color:inherit;min-height:139px;position:relative;border-top:3px solid var(--accent,#659277);font:inherit}.card.open{cursor:pointer}.card.open:hover{border-color:#68a384;background:#f8fcf8}.area{font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#536359;font-weight:750}.value{display:block;margin:7px 0 2px;font-size:clamp(22px,2.25vw,37px);line-height:1.05;font-weight:760;letter-spacing:-.06em;white-space:nowrap}.label{font-size:.88rem;display:block;margin-bottom:6px}.vs,.muted{color:var(--sub);font-size:.82rem}.jump{position:absolute;right:12px;top:9px;color:#427559}.cols{display:grid;grid-template-columns:1.07fr 1fr;gap:14px;margin-top:17px}.box{padding:17px 20px}.box h2{font-size:1.04rem;margin:0 0 13px;letter-spacing:-.02em}.track{display:block;height:7px;border-radius:12px;background:#e8efe8;overflow:hidden;margin-top:5px}.track i{display:block;background:#408565;height:100%;border-radius:12px}.track i.low{background:#ba6e44}.progress{margin:0 0 12px;font-size:.84rem}.progress:last-child{margin:0}.progress .split{gap:6px;align-items:baseline}.progress strong{white-space:nowrap}.focus{display:grid;gap:0}.focus article{padding:10px 0;border-top:1px solid var(--line);font-size:.85rem}.focus article:first-child{border:0;padding-top:0}.focus p{margin:3px 0 0;color:var(--sub)}.chip{border-radius:999px;padding:4px 8px;font-size:.73rem;white-space:nowrap;font-weight:650}.warn{background:#fff2d7;color:#794d14}.good{background:#e1f0e5;color:#246045}.neutral{background:#eaf0eb;color:#3c5849}.danger{background:#f8e7e2;color:#863d30}.scroll{overflow:auto;margin-top:17px}table{width:100%;border-collapse:collapse;font-size:.9rem;text-align:left}th{color:var(--sub);font-weight:650;background:#f3f7f2}th,td{padding:10px 12px;border-bottom:1px solid var(--line)}td:last-child,th:last-child{text-align:right}tbody tr:last-child td{border:0}.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}button:focus-visible,select:focus-visible{outline:3px solid #a1722a;outline-offset:3px}@media(max-width:1150px){.app{grid-template-columns:174px 1fr}aside{padding-inline:12px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.detail{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:720px){.app{display:block}aside{padding:14px}.brand{margin:0 0 12px}nav{display:flex;overflow:auto}nav button{white-space:nowrap;padding:8px}nav i{width:20px}.grid,.grid.detail{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:start;flex-direction:column;gap:8px}.cols{grid-template-columns:1fr}.hero{padding:18px}.value{font-size:26px}.box{padding:15px}.card{min-height:120px}.jump{display:none}}@media print{aside,.refresh,.filters{display:none}.app{display:block}main{padding:0}.hero,.card,.box{print-color-adjust:exact}.box{break-inside:avoid}}
+</style><style>
+.detail-layout{display:grid;grid-template-columns:.88fr 1.12fr;gap:14px;margin:17px 0}.detail-layout .box{min-width:0}.chart-head{display:flex;align-items:start;justify-content:space-between;gap:10px}.chart-head select{max-width:55%;font-size:.82rem}.chart-bars{display:grid;gap:11px;margin:18px 0 10px}.chart-row{display:grid;grid-template-columns:42px 1fr minmax(50px,auto);gap:9px;align-items:center;font-size:.85rem}.chart-row strong{text-align:right;white-space:nowrap}.chart-track{height:18px;background:#edf2eb;border-radius:3px;position:relative}.chart-track span{height:100%;display:block;background:#86ab93;border-radius:3px}.chart-track span.active{background:#25664c}.chart-track i{height:calc(100% + 6px);width:2px;position:absolute;top:-3px;background:#293b34}.chart-note{font-size:.76rem;color:#536359;margin:13px 0 0}.metrics-table th:first-child,.data-table th[scope=row]{background:transparent}.data-table th[scope=row]{color:#223930}.metrics-table td,.metrics-table th{padding:7px 6px}.metrics-table td:nth-child(n+2),.metrics-table th:nth-child(n+2){text-align:right;white-space:nowrap}.metrics-table{font-size:.8rem}.section-note{font-size:.82rem;color:#536359;margin:0 0 12px}.detail-tail{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:17px}.detail-tail .box{min-width:0}.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.data-table{table-layout:fixed;min-width:490px}.data-table col.org{width:24%}.data-table th,.data-table td{text-align:center;vertical-align:middle;padding:11px 8px}.data-table th:first-child,.data-table td:first-child{text-align:left;padding-left:12px}.data-table td{font-variant-numeric:tabular-nums}.data-table th{line-height:1.2}.data-table td{overflow-wrap:anywhere}.data-table tbody tr:nth-child(even){background:#f8faf7}.data-table.five{min-width:555px}.metrics-table td:nth-child(n+2),.metrics-table th:nth-child(n+2){text-align:center}.metrics-table{table-layout:fixed}.metrics-table th:first-child{width:38%}.metrics-table th:nth-child(2),.metrics-table th:nth-child(3){width:21%}.metrics-table th,.metrics-table td{padding:10px 8px}.metrics-table th:not(:first-child),.metrics-table td:not(:first-child){border-left:1px solid #ebefe8}.metrics-table td{font-variant-numeric:tabular-nums}.infra-actions{margin-top:17px}.infra-actions .focus{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.infra-actions .focus article{padding:12px;border:1px solid var(--line);border-radius:9px}.infra-actions .focus article:first-child{padding:12px;border:1px solid var(--line)}@media(max-width:800px){.infra-actions .focus{grid-template-columns:1fr}}.min-scroll{overflow:auto}.compare-block h2{margin-bottom:7px}.compare-block .section-note{margin-bottom:8px}.small-value{font-size:clamp(20px,2vw,33px)}@media(max-width:1180px){.detail-layout,.detail-tail{grid-template-columns:1fr}}@media(max-width:540px){.chart-head{flex-direction:column}.chart-head select{max-width:100%;width:100%}.metrics-table{min-width:350px}}
+</style>
+<style>
+.app[data-area=infra]{--area-tint:#f5e3d9;--area-soft:#fff6f0;--area-ink:#713c2e;--area-accent:#9b5340;--area-bars:#d6a58e}
+.app[data-area=fin]{--area-tint:#deebf8;--area-soft:#f3f8ff;--area-ink:#274b70;--area-accent:#3d6790;--area-bars:#9fbbd7}
+.app[data-area=edu]{--area-tint:#eee4f5;--area-soft:#faf5fd;--area-ink:#54396e;--area-accent:#74548f;--area-bars:#bea8d0}
+.app[data-area=saude]{--area-tint:#f5e2e9;--area-soft:#fdf5f8;--area-ink:#703951;--area-accent:#97536f;--area-bars:#d7a2b6}
+.app[data-area=com]{--area-tint:#f9ebce;--area-soft:#fffaee;--area-ink:#684819;--area-accent:#92651d;--area-bars:#dbb66e}
+.app:not([data-area=geral]){background:var(--area-soft);color:#29272b;--sub:#57535a;--line:#e6e0e4}
+.app:not([data-area=geral]) aside{background:#303038}
+.app:not([data-area=geral]) .brand small{color:#e1dfe4}
+.app:not([data-area=geral]) nav button{color:#eeeaf0}
+.app:not([data-area=geral]) nav i{color:#dfdbe2}
+.app:not([data-area=geral]) nav button:hover{background:#474650}
+.app:not([data-area=geral]) nav button[aria-current=true],
+.app:not([data-area=geral]) .mark{background:var(--area-tint);color:var(--area-ink)}
+.app:not([data-area=geral]) nav button[aria-current=true] i{color:var(--area-ink)}
+.app:not([data-area=geral]) .hero{background:linear-gradient(112deg,var(--area-tint),var(--area-soft));color:var(--area-ink);border:1px solid var(--area-bars)}
+.app:not([data-area=geral]) .hero small,.app:not([data-area=geral]) .hero p,.app:not([data-area=geral]) .eyebrow{color:var(--area-ink)}
+.app:not([data-area=geral]) .card{border-top-color:var(--area-accent)}
+.app:not([data-area=geral]) .area{color:var(--area-ink)}
+.app:not([data-area=geral]) .chart-track{background:var(--area-soft)}
+.app:not([data-area=geral]) .chart-track span{background:var(--area-bars)}
+.app:not([data-area=geral]) .chart-track span.active{background:var(--area-accent)}
+.app:not([data-area=geral]) .chart-track i{background:#35323a}
+.app:not([data-area=geral]) .data-table th,.app:not([data-area=geral]) .metrics-table th{background:var(--area-soft);color:var(--area-ink)}
+.app:not([data-area=geral]) .data-table tbody tr:nth-child(even){background:var(--area-soft)}
+.app:not([data-area=geral]) .data-table tbody th,.app:not([data-area=geral]) .metrics-table tbody th{background:transparent}
+.app:not([data-area=geral]) select,.app:not([data-area=geral]) .refresh{color:#35323a;border-color:#d5cfd6}
+.app:not([data-area=geral]) .chip.neutral{color:#4f4a52;background:#eeeaf0}
+</style>
+<style>:root{background:#f5f5ef;--line:#e0e3d9}.app{grid-template-columns:minmax(0,1fr);background:#f5f5ef}.app>aside,.app:not([data-area=geral])>aside{position:sticky;top:0;z-index:3;background:#172f28;padding:12px clamp(14px,3vw,46px);display:flex;align-items:center;gap:22px;box-shadow:0 2px 14px #172f2820}.brand{margin:0;white-space:nowrap;flex:none;gap:9px}.brand small{display:block;margin-top:3px}.mark,.app:not([data-area=geral]) .mark{width:34px;height:34px;background:#d6e6bc;color:#192f25;border-radius:8px}nav{display:flex;align-items:center;gap:5px;overflow:auto;padding:3px;scrollbar-width:thin}nav button{white-space:nowrap;font-size:.86rem;font-weight:600;padding:8px 10px}nav i{display:none}main{min-width:0;max-width:1420px;padding-top:21px}.top{margin-bottom:13px;align-items:center;flex-direction:row}.filters select{border-radius:7px}.eyebrow{letter-spacing:.13em;font-size:.75rem}.hero{background:#203e31;border-radius:13px;padding:28px clamp(20px,4vw,42px);position:relative;overflow:hidden}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(35px,5vw,62px);letter-spacing:-.055em}.hero p{font-size:1rem}.hero:after{content:'';pointer-events:none;position:absolute;right:2%;top:-130%;width:360px;height:420px;border-radius:47%;border:1px solid currentColor;opacity:.14;box-shadow:0 0 0 24px currentColor,0 0 0 48px currentColor}.hero>*{position:relative;z-index:1}.app[data-area=jornada]{--area-tint:#e0eaf1;--area-soft:#f2f6f8;--area-ink:#264a61;--area-accent:#356081;--area-bars:#b3c9d8}.jintro{margin-top:17px;display:grid;gap:12px 30px;grid-template-columns:1.15fr 1fr;background:#e6edf1;border:1px solid #d4e0e7;border-radius:13px;padding:22px;color:#213f52}.jintro h2{font-family:Georgia,serif;font-size:clamp(24px,3vw,41px);font-weight:500;margin:5px 0}.jintro p,.jheading p,.jpanel p{margin:0 0 12px;color:#506470;font-size:.88rem}.overline,.sample{font-size:.77rem;font-weight:700;letter-spacing:.045em}.sample{color:#4a6472;align-self:center}.primary{color:white;background:#244d65;border:0;border-radius:6px;padding:9px 12px;cursor:pointer;font-weight:650}.primary:hover{background:#18384c}.jnums{display:flex;align-items:center;gap:18px}.jnums div{flex:1;border-left:1px solid #acc4d1;padding-left:13px}.jnums b,.jflow b,.jdist b{display:block;font:500 2.15rem Georgia,serif}.jnums span,.jdist span{font-size:.84rem}.jfilters{display:flex;gap:10px;flex-wrap:wrap;margin:-5px 0 14px}.jfilters label{display:flex;align-items:center;gap:7px;font-size:.88rem}.jheading{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.jflow,.jgrid,.jdist,.jrates{display:grid;gap:10px}.jflow{grid-template-columns:repeat(3,minmax(0,1fr))}.jflow article,.jdist div,.jrate{padding:12px;border-radius:8px;background:#edf3f6;color:#213f52}.jflow small,.jflow span{display:block;font-size:.83rem}.jbar{background:#d5e2ea;margin-top:8px;border-radius:8px;height:5px}.jbar i{display:block;background:#48728d;height:5px;border-radius:8px}.jgrid{grid-template-columns:.88fr 1.12fr;margin:14px 0}.jdist{grid-template-columns:repeat(5,minmax(0,1fr))}.jrates{grid-template-columns:repeat(3,minmax(0,1fr))}.jrate span,.jrate small{display:block;font-size:.8rem}.jrate b{font-size:1rem}.jtable{overflow:auto}.jtable table{min-width:870px;text-align:center}.jtable th,.jtable td{text-align:center}.jtable th:first-child{text-align:left}.jtable th{background:#eef3f6}.jtable tbody th{background:transparent}.jlink{border:0;background:none;text-align:left;color:#244d65;font-weight:720;cursor:pointer;padding:5px 0}.jlink:hover{text-decoration:underline}.jlink small{display:block;color:#53636c;font-weight:500}.dot{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-weight:800}.dot.yes{background:#dcece5;color:#23543c}.dot.no{background:#f4e9d9;color:#6f4b16}.dot.unknown{background:#e8edf2;color:#3f596c}.dot.na{color:#596365}.jlegend{display:flex;flex-wrap:wrap;gap:4px 11px;font-size:.82rem;color:#506470;margin-bottom:8px}.jdetail{margin-top:14px;background:#eef4f7;padding:12px;border-radius:8px}.jdetail h3{margin:0 0 7px}.jdetail ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.jdetail li{padding-top:7px;border-top:1px solid #d3e0e9;font-size:.86rem}.jdetail li span{display:block;color:#506470}.empty{padding:12px;background:#eef3f6}.refresh[hidden]{display:none}
+@media(max-width:900px){.app{grid-template-columns:1fr}.app>aside,.app:not([data-area=geral])>aside{display:block;position:relative}.brand{margin:0 0 8px}.jgrid{grid-template-columns:1fr}}@media(max-width:560px){main{padding-inline:12px}.jintro{grid-template-columns:1fr}.jrates{grid-template-columns:repeat(2,1fr)}.jflow article,.jdist div{padding:7px}.jflow b,.jdist b{font-size:1.45rem}.jdist span{font-size:.72rem}.top{gap:7px}.eyebrow{font-size:.64rem}.hero:after{opacity:.06}.jdetail ul{grid-template-columns:1fr}}
+</style>
+<style>.period-wrap{display:flex;gap:8px 15px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.period-set{display:flex;gap:4px;flex-wrap:wrap}.period-set button,.textbtn{background:#fff;color:#294337;border:1px solid #d2ddd5;border-radius:7px;padding:6px 8px;font-size:.87rem;cursor:pointer}.period-set button[aria-pressed=true]{background:#214e3b;color:white;border-color:#214e3b;font-weight:700}.period-set .nodata:not([aria-pressed=true]){background:#f2f3ee;color:#555f57;border-style:dashed}.period-set button:hover,.textbtn:hover{box-shadow:inset 0 0 0 1px #588070}.cover-summary{margin-top:17px}.summary-title{display:flex;justify-content:space-between;gap:10px;align-items:center}.summary-title h2{margin-bottom:4px}.summary-title p,.cover-summary>small{color:#536359;font-size:.88rem;margin:0}.summary-grid{display:grid;grid-template-columns:200px 1fr;gap:18px;margin:14px 0}.base-count{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;width:100%;padding:12px;border-radius:9px;background:#eef4eb;border:1px solid #cadaac;color:#193d2b;cursor:pointer}.base-count strong{font:500 3.1rem Georgia,serif}.base-count small{margin-top:5px;text-decoration:underline}.summary-bars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px}.sumrow{display:grid;grid-template-columns:minmax(93px,1.2fr) minmax(26px,1fr) auto;align-items:center;gap:6px;text-align:left;background:none;border:0;border-bottom:1px solid #e0e7df;color:#24372d;font-size:.87rem;cursor:pointer;padding:5px 0}.sumrow:hover,.flow-item:hover,.distpick:hover{background:#e9f1ea}.sumtrack{display:block;border-radius:8px;background:#e2ece1;height:7px}.sumtrack i{display:block;height:7px;background:#477c61;border-radius:8px}.flow-item,.distpick{border:1px solid #d9e4e9;text-align:left;color:#213f52;background:#edf3f6;border-radius:8px;padding:10px;cursor:pointer}.distpick[aria-expanded=true]{border:2px solid #356081}.flow-item b,.distpick b{display:block;font:500 2.05rem Georgia,serif}.flow-item span,.distpick span{font-size:.85rem}.realgrid{align-items:start}.inline-list{margin-top:8px;padding:8px;background:#f2f5f5;border-radius:8px}.inline-list h3{margin:0 0 6px;font-size:1rem}.inline-list ul{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto}.inline-list li{display:flex;justify-content:space-between;gap:8px;padding:7px;border-bottom:1px solid #dce7e7;font-size:.88rem}.inline-list li span{color:#455e67;text-align:right}.usechart{display:grid;gap:8px}.usechart article{border-top:1px solid #dfe9e9;padding-top:7px}.usebar{height:24px;display:flex;overflow:hidden;border-radius:6px;min-width:0}.usebar button{min-width:0;border:0;border-right:1px solid #fff;font-size:.84rem;font-weight:700;cursor:pointer;padding:0}.usebar button:hover{filter:brightness(.91)}.usebar button.used,.lgused:before{background:#407a60;color:#fff}.usebar button.no,.lgno:before{background:#e7c78f;color:#372a17}.usebar button.missing,.lgmissing:before{background:#cbd9e2;color:#283f4e}.chartlegend span:before{content:'';display:inline-block;width:9px;height:9px;margin-right:5px;border-radius:2px}.use-meta,.use-label{font-size:.87rem}.use-meta .textbtn{padding:2px 6px;margin-top:2px}.use-meta>span{color:#52635c}.metriclist{cursor:pointer}.metriclist:hover{box-shadow:0 0 0 2px #77978b}dialog{width:min(730px,calc(100vw - 25px));border:1px solid #b8c9bf;border-radius:14px;padding:18px;color:#20382c}dialog::backdrop{background:#182d27a6}dialog h2{margin:0 0 4px;font-size:1.25rem}dialog .split{align-items:start}#listSearch{margin:8px 0;width:100%;padding:9px;border:1px solid #aebfb5;border-radius:6px;font:inherit}#listItems{padding:0;margin:3px 0;list-style:none;max-height:53vh;overflow:auto}#listItems li{display:grid;grid-template-columns:76px 1fr;gap:3px;padding:7px;border-bottom:1px solid #dbe6df}#listItems small{grid-column:2;color:#536359}.no-period{min-height:170px}.no-period h2{font-size:1.3rem}.jdetail p{margin:0 0 9px;font-size:.86rem}.jdetail li small{color:#586c78}.jtable tbody td:last-child{font-variant-numeric:tabular-nums}
+@media(max-width:780px){.summary-grid{grid-template-columns:1fr}.summary-bars{grid-template-columns:1fr}.top{align-items:flex-start;flex-direction:column}.period-wrap{justify-content:flex-start}}
+@media(max-width:540px){.summary-title{align-items:flex-start}.jdist{gap:4px}.distpick{padding:4px}.distpick b,.flow-item b{font-size:1.45rem}.distpick span{font-size:.73rem}.use-label,.use-meta{font-size:.82rem}}
+.summary-bars{gap:10px}.sumrow{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"label count" "bar bar";gap:9px 12px;padding:11px 13px;background:#f7f9f5;border:1px solid #dfe8df;border-radius:10px}.sumrow>span:first-child{grid-area:label;line-height:1.25;font-weight:600}.sumrow b{grid-area:count;white-space:nowrap}.sumrow .sumtrack{grid-area:bar}.journey-stack{display:grid;gap:14px;margin:14px 0}.journey-stack .usechart{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}.jpage-controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:12px;font-size:.88rem}.jpage-controls div{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.jpage-controls button:disabled{opacity:.45;cursor:default}.metric-trigger{appearance:none;border:0;background:transparent;padding:2px 0;color:#245746;text-decoration:underline;text-underline-offset:3px;font:inherit;font-weight:750;cursor:pointer}.metric-trigger:hover{color:#134332}.metric-trigger:focus-visible,.sumrow:focus-visible{outline:2px solid #3a7757;outline-offset:3px}
+@media(max-width:780px){.journey-stack .usechart{grid-template-columns:1fr}}
+</style>
+<div class="app" id="app" data-area="geral"><aside><div class="brand"><span class="mark" aria-hidden="true">◇</span><div>Povos da Floresta<br><small>Gestão dos GTs</small></div></div><nav id="nav" aria-label="Áreas"></nav></aside><main><div class="top"><span class="eyebrow">Painel executivo · Prévia</span><div class="period-wrap"><div id="yearButtons" class="period-set" role="group" aria-label="Ano"></div><div id="monthButtons" class="period-set" role="group" aria-label="Mês"></div></div></div><div id="content"></div><div class="sr" id="live" aria-live="polite"></div></main></div>
+<dialog id="panelList" aria-labelledby="listTitle"><div class="split"><div><h2 id="listTitle"></h2><p class="section-note" id="listCount" aria-live="polite"></p></div><form method="dialog"><button class="textbtn">Fechar</button></form></div><label class="sr" for="listSearch">Buscar na lista</label><input type="search" id="listSearch" placeholder="Buscar por nome, código, comunidade ou UF"><ul id="listItems"></ul><div id="listPager" class="jpage-controls" aria-label="Páginas de registros"></div></dialog><script>
+const areas={
+geral:{name:'Visão geral',icon:'◫',desc:'Resultados do mês, avanço das metas e pontos que precisam de decisão.'},
+jornada:{name:'Jornada',icon:'◎',desc:'Em que momento cada comunidade está e em quais frentes já teve uso verificado.'},
+infra:{name:'Infraestrutura',icon:'◇',color:'#438563',desc:'Conectividade, energia, manutenção e segunda onda acompanhadas separadamente.',metrics:[['Novas comunidades conectadas',125,' comunidades'],['Kits de energia instalados',65,' kits'],['Manutenções concluídas',12,' serviços'],['Segundas ondas concluídas',8,' serviços']],rows:[['CNS','42','24','4','2'],['COIAB','29','14','3','2'],['CONAQ','17','8','2','1'],['Demais parceiros','16','6','1','1']],cols:['Organização','Conectividade','Energia','Manutenção','Segunda onda']},
+fin:{name:'Financeiro',icon:'≋',color:'#8f7544',desc:'Repasses regulares e emergenciais, da previsão à confirmação do pagamento.',metrics:[['Repasses regulares pagos',450000,'R$'],['Emergenciais pagos',24000,'R$'],['Regulares previstos',450000,'R$'],['Regulares a pagar',null,'R$']],cols:['Organização','Previsto regular','Pago regular','A pagar','Pago emergencial']},
+edu:{name:'Educação',icon:'▤',color:'#66846b',desc:'Turmas, participantes concluintes e alcance por comunidade.',metrics:[['Turmas concluídas',12,' turmas'],['Alunos concluintes',240,' pessoas'],['Comunidades com concluintes',100,' comunidades']],cols:['Curso','Turmas concluídas','Alunos concluintes']},
+saude:{name:'Saúde',icon:'✚',color:'#5d7d9c',desc:'Uso da Conexão Saúde, comunidades ativas e ações de formação.',metrics:[['Utilizações registradas',600,' utilizações'],['Comunidades com uso',45,' comunidades'],['Formações realizadas',6,' ações']],cols:['Frente','Entrega acompanhada','Realizado']},
+com:{name:'Comunicação',icon:'◉',color:'#a67966',desc:'Entregas de comunicação e acompanhamento do calendário editorial.',metrics:[['Peças publicadas',20,' peças'],['Campanhas realizadas',4,' campanhas'],['Pautas em produção',null,' pautas']],cols:['Frente','Entrega acompanhada','Realizado']}
+};
+const data={out:{infra:[96,46,8,4],fin:[345000,12000,450000,105000],edu:[8,172,73],saude:[441,32,3],com:[15,2,7]},nov:{infra:[100,52,10,6],fin:[386000,18000,450000,64000],edu:[9,90,20],saude:[512,50,4],com:[18,3,6]},dez:{infra:[82,41,7,4],fin:[298000,9600,450000,152000],edu:[7,149,61],saude:[408,29,3],com:[13,2,8]}};
+const keys=['infra','fin','edu','saude','com'];const names={out:'Outubro de 2026',nov:'Novembro de 2026',dez:'Dezembro de 2026'};const periods={out:'Até 31/10/2026',nov:'Até 30/11/2026',dez:'Até 11/12/2026'};let page='geral',month='nov',rev=0;
+const fmt=(v,u)=>u==='R$'?new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0}).format(v):v.toLocaleString('pt-BR');
+const values=k=>data[month][k].map((v,i)=>v+(month==='nov'&&rev===1?(k==='infra'&&i===1?8:k==='edu'&&i===0?1:k==='edu'&&i===1?20:0):0));
+const distribute=(v,w)=>{let a=0,b=0;return w.map(x=>{a+=x;let n=Math.round(v*a);let d=n-b;b=n;return d})};
+function card(k,i=0,open=false){const ar=areas[k],m=ar.metrics[i],v=values(k)[i];return '<'+(open?'button class="card open" data-open="'+k+'"':'article class="card"')+' style="--accent:'+ar.color+'"><span class="area">'+ar.name+'</span>'+(open?'<span class="jump" aria-hidden="true">↗</span>':'')+'<strong class="value">'+fmt(v,m[2])+'</strong><span class="label">'+m[0]+'</span><span class="vs">'+(m[1]&&!(k==='fin'&&i===2)?'de '+fmt(m[1],m[2])+' previstos':k==='fin'&&i===3?'Saldo do repasse regular':'No período selecionado')+'</span></'+(open?'button':'article')+'>'}
+const listKind=(k,i)=>({infra:['base','infra-1','infra-2','infra-3'],fin:['fin-0','fin-1','fin-2','fin-3'],edu:['edu-0','pupils','used-0'],saude:['saude-0','used-1','saude-2'],com:['com-0','com-1','com-2']}[k][i]);
+function progress(k,i,l){let m=areas[k].metrics[i],v=values(k)[i],p=Math.round(100*v/m[1]);return '<div class="progress"><div class="split"><span>'+l+'</span><strong><button class="metric-trigger" data-list="'+listKind(k,i)+'" aria-label="Ver registros: '+l+', '+fmt(v,m[2])+'">'+fmt(v,m[2])+'</button> / '+fmt(m[1],m[2])+' · '+p+'%</strong></div><span class="track" aria-hidden="true"><i class="'+(p<80?'low':'')+'" style="width:'+Math.min(100,p)+'%"></i></span></div>'}
+function focus(title,tag,msg,style){return '<article><div class="split"><strong>'+title+'</strong><span class="chip '+style+'">'+tag+'</span></div><p>'+msg+'</p></article>'}
+function rows(k){const v=values(k);if(k==='infra'){const ms=[[.4,.28,.16,.16],[.46,.27,.15,.12],[.4,.3,.2,.1],[.33,.33,.17,.17]].map((w,i)=>distribute(v[i],w));return ['CNS','COIAB','CONAQ','Demais parceiros'].map((s,i)=>[s,...ms.map(col=>col[i])])}
+if(k==='fin'){const w=[.43,.31,.26],a=distribute(v[0],w),b=distribute(v[2],w),c=distribute(v[1],w);return ['CNS','COIAB','CONAQ'].map((s,i)=>[s,...[b[i],a[i],b[i]-a[i],c[i]].map(n=>fmt(n,'R$'))])}
+if(k==='edu'){const configs=classConfigs(), ps=students();return [...new Set(configs.map(c=>c.course))].map(course=>[course,configs.filter(c=>c.course===course).length,ps.filter(s=>s.course===course).length]);}
+if(k==='saude')return [['Conexão Saúde','Utilizações registradas',v[0]],['Acompanhamento comunitário','Comunidades distintas com uso',v[1]],['Formação','Ações de formação realizadas',v[2]]];
+return [['Editorial','Peças publicadas',v[0]],['Campanhas','Campanhas realizadas',v[1]],['Planejamento','Pautas em produção',v[2]]]}
+
+const trendIndex={}, periodsList=['out','nov','dez'];
+const detail={
+ infra:{compare:'Entregas do período',by:'Novas conexões e kits de energia por organização, com serviços de continuidade em colunas próprias.', action:[['Conectividade','Validar as rotas dos kits ainda não ativados','Operações de Infra','Em análise'],['Energia','Confirmar agenda para localidades que já têm conexão','GT Energia','A programar'],['Manutenção','Priorizar chamados com serviço interrompido','Suporte de campo','Prioridade']],extra:[]},
+ fin:{compare:'Saldo e execução dos repasses regulares',by:'O saldo a pagar é o previsto regular menos o pago regular. Os emergenciais pagos aparecem à parte.',action:[['Repasses regulares','Conciliar execução e comprovantes do lote','Financeiro','Em análise'],['Emergenciais','Vincular cada pagamento ao deslocamento ou serviço','Financeiro + Logística','A conferir'],['Próximo lote','Confirmar documentação antes da liberação','Coordenação','A programar']],extra:['Critério de fechamento','Registro de execução não é confirmação de pagamento','Acompanhar separadamente previsão, pagamentos confirmados e saldo regular.','Regulares','Emergenciais','Conciliação']},
+ edu:{compare:'Entrega e alcance das formações',by:'Turmas e concluintes por curso. O alcance por comunidade é deduplicado no total da área.',action:[['Sabedoria Digital Básico','Confirmar a lista de concluintes da próxima turma','GT Educação','Em análise'],['No Seu Tempo','Revisar os retornos dos participantes com etapas pendentes','Inclusão Digital','Em andamento'],['ACE Energia','Acompanhar o calendário da etapa de campo','Educação + Energia','A programar']],extra:['Alcance comunitário','Conclusão individual e alcance territorial são dois indicadores','Uma comunidade com mais de uma pessoa formada aparece uma vez no alcance.','Turmas','Pessoas','Comunidades']},
+ saude:{compare:'Uso, alcance e formação',by:'Utilizações são ocorrências de uso; comunidades com uso são localidades distintas.',action:[['Conexão Saúde','Verificar comunidades habilitadas sem registro de uso','GT Saúde','Em análise'],['Formação','Confirmar agenda com os pontos focais locais','Equipe de formação','A programar'],['Acompanhamento','Distinguir uso recorrente de primeira utilização','Equipe de monitoração','A conferir']],extra:['Leitura do indicador','Uma comunidade pode ter várias utilizações','Ver o volume junto com a distribuição entre as localidades, não como atendimento individual.','Utilizações','Comunidades','Formação']},
+ com:{compare:'Calendário editorial e publicações',by:'Peças e campanhas publicadas são entregas. Pautas em produção mostram fila, não resultado concluído.',action:[['Calendário editorial','Fechar a programação da próxima semana','GT Comunicação','Em andamento'],['Campanhas','Validar materiais antes da publicação','Equipe de comunicação','A conferir'],['Comunicação comunitária','Confirmar os canais e o retorno das lideranças','Comunicação + Relacionamento','Em análise']],extra:['Fluxo editorial','Acompanhar pauta, aprovação e publicação','Distinguir o que ainda está em produção do que já foi publicado.','Editorial','Campanhas','Comunidades']}
+};
+const historicalValue=(m,k,i)=>data[m][k][i]+(m==='nov'&&rev===1?(k==='infra'&&i===1?8:k==='edu'&&i===0?1:k==='edu'&&i===1?20:0):0);
+const badge=s=>'<span class="chip '+(s==='Prioridade'?'danger':s==='A conferir'?'warn':s==='Em andamento'?'good':'neutral')+'">'+s+'</span>';
+const metricNames={
+ infra:['Novas conexões','Kits de energia','Manutenções','Segundas ondas'],
+ fin:['Regular pago','Emergencial pago','Regular previsto','Saldo regular'],
+ edu:['Turmas concluídas','Pessoas concluintes','Comunidades alcançadas'],
+ saude:['Utilizações registradas','Comunidades com uso','Ações de formação'],
+ com:['Peças publicadas','Campanhas realizadas','Pautas em produção']
+};
+function trend(k){
+ const i=trendIndex[k]??0,m=areas[k].metrics[i],u=m[2],target=(k==='fin'&&i===2)?null:m[1],list=periodsList.map(x=>historicalValue(x,k,i)),peak=Math.max(1,target||0,...list);
+ return '<section class="box"><div class="chart-head"><h2>Evolução por competência</h2><label class="sr" for="trendMetric">Indicador do gráfico</label><select id="trendMetric">'+metricNames[k].map((n,j)=>'<option value="'+j+'" '+(i===j?'selected':'')+'>'+n+'</option>').join('')+'</select></div><div class="chart-bars">'+list.map((v,j)=>'<div class="chart-row"><span>'+['Out','Nov','Dez'][j]+(j===2?'*':'')+'</span><div class="chart-track" aria-hidden="true"><span class="'+(month===periodsList[j]?'active':'')+'" style="width:'+100*v/peak+'%"></span>'+(target?'<i style="left:calc('+100*target/peak+'% - 2px)"></i>':'')+'</div><strong>'+fmt(v,u)+'</strong></div>').join('')+'</div><p class="chart-note">'+(target?'Traço escuro: referência mensal de '+fmt(target,u)+'. ':'')+'* Dezembro parcial, até 11/12.</p></section>';
+}
+function metricsTable(k){
+ const vs=values(k), all=areas[k].metrics.map((m,i)=>{
+ const target=(k==='fin'&&i===2)?null:m[1],u=m[2],v=vs[i];
+ return '<tr><th scope="row">'+metricNames[k][i]+'</th><td>'+(target?fmt(target,u):'—')+'</td><td><strong>'+fmt(v,u)+'</strong></td><td>'+(target?Math.round(v/target*100)+'%':'—')+'</td></tr>'}).join('');
+ return '<section class="box compare-block min-scroll"><h2>'+detail[k].compare+'</h2><p class="section-note">'+(month==='dez'?'Fechamento parcial do mês.':'Mês fechado.')+' '+(k==='fin'?'% do previsto = pago regular ÷ valor previsto.':'% da meta = realizado ÷ meta do mês.')+'</p><table class="metrics-table"><thead><tr><th scope="col">Indicador</th><th scope="col">'+(k==='fin'?'Previsto':'Meta do mês')+'</th><th scope="col">Realizado</th><th scope="col">'+(k==='fin'?'% do previsto':'% da meta')+'</th></tr></thead><tbody>'+all+'</tbody></table></section>';
+}
+function decisions(k){
+ const d=detail[k],extra=d.extra;
+ const items='<h2>Pendências e próximos passos</h2><div class="focus">'+d.action.map(([front,decision,owner,status])=>'<article><div class="split"><strong>'+front+'</strong>'+badge(status)+'</div><p>'+decision+'</p><p class="muted">Responsável: '+owner+'</p></article>').join('')+'</div>';
+ if(k==='infra') return '<section class="box infra-actions">'+items+'</section>';
+ return '<div class="detail-tail"><section class="box">'+items+'</section><section class="box"><h2>'+extra[0]+'</h2><strong>'+extra[1]+'</strong><p class="section-note" style="margin-top:8px">'+extra[2]+'</p><div class="tag-row">'+extra.slice(3).map(x=>'<span class="chip neutral">'+x+'</span>').join('')+'</div></section></div>';
+}
+
+const fronts=['Educação','Saúde','Empreendedorismo','Proteção Territorial','Energia','Ancestralidade e Cultura'];
+const proof=['Conclusão de formação registrada','Consulta realizada','Participação em atividade registrada','Uso da ferramenta registrado','Ação comunitária registrada','Participação cultural registrada'];
+const samples=[
+ ['COM-001','Comunidade Ipê','AM',3,[1,1,0,-1,1,-1]],['COM-002','Comunidade Samaúma','AM',3,[1,0,1,null,-1,1]],
+ ['COM-003','Comunidade Castanheira','PA',3,[0,1,null,null,0,-1]],['COM-004','Comunidade Buriti','PA',3,[0,0,0,-1,0,0]],
+ ['COM-005','Comunidade Jatobá','AC',3,[null,null,null,null,-1,null]],['COM-006','Comunidade Andiroba','AM',2,[]],
+ ['COM-007','Comunidade Açaí','PA',1,[]],['COM-008','Comunidade Copaíba','AC',3,[1,1,1,0,0,1]],
+ ['COM-009','Comunidade Taperebá','PA',2,[]],['COM-010','Comunidade Tucumã','AM',3,[1,1,-1,0,0,null]],
+ ['COM-011','Comunidade Muruci','AC',1,[]],['COM-012','Comunidade Ingá','AM',3,[0,0,0,0,1,0]]
+];
+const stage=['','Solicitada','Contatada','Conectada'];
+const status={1:'Uso verificado',0:'Sem uso no período','-1':'Não se aplica',null:'Sem dado'};
+const sym={1:'✓',0:'○','-1':'—',null:'·'};
+let jUF='',jStage='',jPick='';
+function jrows(){
+ const n={out:8,nov:10,dez:12}[month];
+ return samples.slice(0,n).filter(x=>(!jUF||x[2]===jUF)&&(!jStage||x[3]===Number(jStage)));
+}
+function jFlow(rs){
+ const count=[1,2,3].map(s=>rs.filter(r=>r[3]>=s).length);
+ return '<div class="jflow">'+count.map((x,i)=>'<article><small>'+['Pedido recebido','Contato Técnico / Helcon','Instalação finalizada'][i]+'</small><b>'+x+'</b><span>'+['Solicitadas','Contatadas','Conectadas'][i]+'</span><div class="jbar"><i style="width:'+(count[0]?100*x/count[0]:0)+'%"></i></div></article>').join('')+'</div>';
+}
+function jDist(rs){
+ const ns=[0,0,0,0,0];rs.filter(r=>r[3]===3).forEach(r=>{let u=r[4].filter(x=>x===1).length;ns[u?Math.min(u,3):r[4].includes(null)?4:0]++;});
+ return ns;
+}
+function jSnapshot(){
+ const n=jDist(samples.slice(0,{out:8,nov:10,dez:12}[month]));
+ return '<section class="jintro"><div><span class="overline">DA CONEXÃO AO USO</span><h2>Jornada das comunidades</h2><p>Do pedido de instalação aos serviços já usados em cada território.</p><button class="primary" data-open="jornada">Explorar jornada</button></div><div class="jnums"><div><b>'+n.slice(1,4).reduce((a,b)=>a+b,0)+'</b><span>com pelo menos um GT em uso</span></div><div><b>'+n[4]+'</b><span>sem dado de uso confirmado</span></div></div><small class="sample">Amostra ilustrativa · não representa os totais da Rede</small></section>';
+}
+function jMatrix(rs){
+ const use=rs.filter(r=>r[3]===3), pages=Math.max(1,Math.ceil(use.length/25));
+ jPageIndex=Math.min(jPageIndex,pages-1);
+ const start=jPageIndex*25, shown=use.slice(start,start+25);
+ const pager=use.length?'<div class="jpage-controls"><span aria-live="polite">'+(start+1)+'–'+(start+shown.length)+' de '+use.length+' comunidades</span><div role="group" aria-label="Páginas de comunidades"><button class="textbtn" data-jpage="prev" '+(jPageIndex===0?'disabled':'')+'>Anterior</button><span>Página '+(jPageIndex+1)+' de '+pages+'</span><button class="textbtn" data-jpage="next" '+(jPageIndex>=pages-1?'disabled':'')+'>Próxima</button></div></div>':'';
+ const badges=(r,i)=>{const x=r[4][i]??null,k=x===1?'yes':x===0?'no':x===-1?'na':'unknown';return '<span class="dot '+k+'" aria-label="'+status[x]+'" title="'+status[x]+'">'+sym[x]+'</span>';};
+ return '<section class="box jmatrix"><div class="jheading"><div><h2>Comunidades conectadas</h2><p>Abra uma comunidade para ver o que sustenta cada marcação.</p></div><div class="jlegend"><span>✓ Uso verificado</span><span>○ Sem uso</span><span>· Sem dado</span><span>— Não se aplica</span></div></div>'+
+ (use.length?'<div class="jtable"><table><thead><tr><th scope="col">Comunidade</th>'+fronts.map(f=>'<th scope="col">'+f+'</th>').join('')+'<th scope="col">GTs com uso verificado</th></tr></thead><tbody>'+shown.map(r=>'<tr><th scope="row"><button class="jlink" data-community="'+r[0]+'" aria-expanded="'+(jPick===r[0])+'">'+r[1]+'<small>'+r[0]+' · '+r[2]+'</small></button></th>'+fronts.map((_,i)=>'<td>'+badges(r,i)+'</td>').join('')+'<td><b>'+(r[4].some(x=>x===1||x===0)?r[4].filter(x=>x===1).length:'—')+'</b></td></tr>').join('')+'</tbody></table></div>':'<p class="empty">Nenhuma comunidade conectada neste recorte.</p>')+pager+renderDetail(shown.find(r=>r[0]===jPick))+'</section>';
+}
+function jDetail(r){return r?'<section class="jdetail" aria-label="Evidências da comunidade"><h3>'+r[1]+'</h3><ul>'+fronts.map((f,i)=>'<li><strong>'+f+'</strong><span>'+(r[4][i]===1?proof[i]:status[r[4][i]])+'</span></li>').join('')+'</ul></section>':'';}
+function jPage(){
+ const rs=jrows(), n=jDist(rs);const rateRows=rs.filter(r=>r[3]===3);
+ const filters='<div class="jfilters"><label>UF<select id="jUF"><option value="">Todas</option>'+['AC','AM','PA'].map(x=>'<option '+(x===jUF?'selected':'')+'>'+x+'</option>').join('')+'</select></label><label>Etapa atual<select id="jStage"><option value="">Todas</option>'+stage.slice(1).map((s,i)=>'<option value="'+(i+1)+'" '+(jStage===String(i+1)?'selected':'')+'>'+s+'</option>').join('')+'</select></label></div>';
+ const rates=fronts.map((f,i)=>{const use=rateRows.filter(r=>r[4][i]===1).length, known=rateRows.filter(r=>r[4][i]===0||r[4][i]===1).length, miss=rateRows.filter(r=>r[4][i]===null).length;return '<div class="jrate"><span>'+f+'</span><b>'+(known?Math.round(100*use/known)+'%':'Sem dado')+'</b><small>'+use+'/'+known+' com dado'+(miss?' · '+miss+' sem dado':'')+'</small></div>';}).join('');
+ const pending=rs.filter(r=>r[3]<3); const pipeline=pending.length?'<section class="box jmatrix"><h2>Antes da conexão</h2><div class="jrates">'+pending.map(r=>'<div class="jrate"><b>'+r[1]+'</b><small>'+r[2]+' · '+stage[r[3]]+'</small></div>').join('')+'</div></section>':'';
+ return filters+'<section class="box jpanel"><div class="jheading"><div><h2>Do pedido à conexão</h2><p>Etapas acumuladas no recorte; os GTs após a conexão não seguem ordem fixa.</p></div><span class="sample">Amostra fictícia</span></div>'+jFlow(rs)+'</section>'+
+ '<div class="jgrid"><section class="box jpanel"><h2>Quantos GTs tiveram uso?</h2><p>Distribuição das comunidades conectadas no recorte.</p><div class="jdist">'+n.map((v,i)=>'<div><b>'+v+'</b><span>'+['0 GTs','1 GT','2 GTs','3+ GTs','Sem dado'][i]+'</span></div>').join('')+'</div></section>'+
+ '<section class="box jpanel"><h2>Uso por frente</h2><p>Entre conectadas elegíveis com dado. Sem dado fica fora da taxa.</p><div class="jrates">'+rates+'</div></section></div>'+jMatrix(rs)+pipeline;
+}
+
+const monthList=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
+const activeMonth={9:'out',10:'nov',11:'dez'};
+let year=2026, chosen=10, groupPick='', waitPick=-1, jPageIndex=0;
+const demo={out:[96,73,32,172,8],nov:[100,20,50,90,9],dez:[82,61,29,149,7]};
+const ufCodes=['AM','PA','AC','RO','RR','AP','MT','TO','MA'];
+const plants=['Ipê','Samaúma','Castanheira','Buriti','Jatobá','Andiroba','Açaí','Copaíba','Taperebá','Tucumã','Muruci','Ingá'];
+function cohortAll(){
+ const d=demo[month], total=d[0], targets=[d[1],d[2],Math.round(total*.27),Math.round(total*.16),Math.round(total*.34),Math.round(total*.12)];
+ return Array.from({length:total+12},(_,i)=>{
+  const name='Comunidade '+(i<12?plants[i]:plants[i%12]+' '+Math.floor(i/12+1));
+  const r=i<total?fronts.map((_,f)=>{
+   const rank=(i+total-((f*11)%total))%total;
+   if(rank<targets[f])return 1;
+   if(rank>=targets[f]&&rank<targets[f]+(f+2)*2)return null;
+   if([2,3,4,5].includes(f)&&rank>=total-(f+1))return -1;
+   return 0;
+  }):[];
+  return ['COM-'+String(i+1).padStart(3,'0'),name,ufCodes[i%ufCodes.length],i<total?3:i<total+8?2:1,r];
+ });
+}
+function demoDate(i){
+ const m={out:'10',nov:'11',dez:'12'}[month], last=month==='dez'?11:month==='nov'?30:31;
+ return String(1+i%last).padStart(2,'0')+'/'+m+'/2026';
+}
+function classConfigs(){
+ const cs=['Sabedoria Digital','ACE','No Seu Tempo'];
+ return Array.from({length:demo[month][4]},(_,i)=>({course:cs[i%3], name:cs[i%3]+' · Turma '+String(Math.floor(i/3)+1).padStart(2,'0'),date:demoDate(3*i+1)}));
+}
+function students(){
+ const d=demo[month], eligible=cohortAll().filter(r=>r[4][0]===1), classes=classConfigs();
+ return Array.from({length:d[3]},(_,i)=>{const c=classes[i%classes.length];return {id:'AL-'+String(i+1).padStart(3,'0'),name:'Aluno fictício '+String(i+1).padStart(3,'0'),r:eligible[i%eligible.length],turma:c.name,course:c.course,date:c.date};});
+}
+function scopeAll(rows=cohortAll()){return rows.filter(x=>(!jUF||x[2]===jUF)&&(!jStage||x[3]===Number(jStage)));}
+function compactOverview(){
+ const rs=cohortAll().filter(r=>r[3]===3);
+ return '<section class="box cover-summary"><div class="summary-title"><div><h2>Jornada das Comunidades</h2><p>Onde a Rede já atuou após a conexão</p></div><button class="textbtn" data-open="jornada">Ver Jornada</button></div><div class="summary-grid"><button class="base-count" data-list="base"><strong>'+rs.length+'</strong><span>comunidades conectadas no mês</span><small>Ver lista</small></button><div class="summary-bars">'+fronts.map((f,i)=>{const m=measure(rs,i);return '<button class="sumrow" data-list="used-'+i+'"><span>'+f+'</span><span class="sumtrack"><i style="width:'+m.p+'%"></i></span><b>'+m.used.length+' de '+m.total+'</b></button>';}).join('')+'</div></div><small>Comunidades únicas por GT. Uma comunidade pode aparecer em várias frentes.</small></section>';
+}
+function measure(rs,i){
+ const a=rs.filter(r=>r[3]===3), used=a.filter(r=>r[4][i]===1), no=a.filter(r=>r[4][i]===0), missing=a.filter(r=>r[4][i]===null), na=a.filter(r=>r[4][i]===-1), total=a.length-na.length;
+ return {used,no,missing,na,total,p:total?Math.round(100*used.length/total):0};
+}
+function stageCard(rs){
+ const steps=[1,2,3].map(k=>rs.filter(r=>r[3]>=k));
+ return '<section class="box jpanel"><div class="jheading"><div><h2>Do pedido à conexão</h2><p>Avanço acumulado no mês e na UF selecionada. O filtro de etapa afeta o detalhe abaixo, sem mudar o funil.</p></div></div><div class="jflow">'+steps.map((list,i)=>'<button class="flow-item" data-list="step-'+(i+1)+'"><small>'+['Pedido recebido','Contato Técnico / Helcon','Instalação concluída'][i]+'</small><b>'+list.length+'</b><span>'+['Solicitadas','Contatadas','Conectadas'][i]+'</span><div class="jbar"><i style="width:'+(steps[0].length?100*list.length/steps[0].length:0)+'%"></i></div></button>').join('')+'</div></section>';
+}
+const groups=['0 GTs','1 GT','2 GTs','3+ GTs','Sem informação'];
+function groupFor(r){const n=r[4].filter(x=>x===1).length;return n?Math.min(n,3):r[4].includes(null)?4:0;}
+function distribution(rs){
+ const con=rs.filter(r=>r[3]===3), lists=groups.map((_,i)=>con.filter(r=>groupFor(r)===i));
+ return '<section class="box jpanel compact"><h2>Quantos GTs tiveram uso confirmado?</h2><p>Selecione uma faixa para ver as comunidades e os GTs que cada uma usou.</p><div class="jdist">'+lists.map((l,i)=>'<button class="distpick" data-group="'+i+'" aria-expanded="'+(groupPick===String(i))+'"><b>'+l.length+'</b><span>'+groups[i]+'</span></button>').join('')+'</div>'+
+ (groupPick!==''?'<div class="inline-list"><h3>'+groups[+groupPick]+'</h3>'+rowsInLine(lists[+groupPick],r=>{const a=fronts.filter((_,i)=>r[4][i]===1);return a.length?a.join(' · '):r[4].includes(null)?'Sem informação':'Sem uso confirmado';})+'</div>':'')+'</section>';
+}
+function rowsInLine(rs,label){return rs.length?'<ul>'+rs.map(r=>'<li><b>'+r[1]+'</b><span>'+label(r)+'</span></li>').join('')+'</ul>':'<p>Nenhuma comunidade neste recorte.</p>';}
+function usageChart(rs){
+ return '<section class="box jpanel compact"><h2>Uso por GT</h2><p>Uso confirmado sobre as comunidades conectadas que fazem parte do público de cada GT. As comunidades sem informação continuam no total.</p><div class="jlegend chartlegend"><span class="lgused">Uso confirmado</span><span class="lgno">Sem uso</span><span class="lgmissing">Sem informação</span></div><div class="usechart">'+fronts.map((f,i)=>{const m=measure(rs,i), rest=m.no.length+m.missing.length;return '<article><div class="split use-label"><strong>'+f+'</strong><b>'+(m.total?m.p+'%':'Sem dados')+'</b></div><div class="usebar">'+['used','no','missing'].map((k)=>m[k].length?'<button class="'+k+'" data-list="'+k+'-'+i+'" style="flex:'+m[k].length+'" aria-label="'+m[k].length+' '+({used:'com uso confirmado',no:'sem uso',missing:'sem informação'})[k]+' em '+f+'"><span>'+m[k].length+'</span></button>':'').join('')+'</div><div class="split use-meta"><span>'+m.used.length+' de '+m.total+' com uso confirmado'+(m.na.length?' · '+m.na.length+' não se '+(m.na.length===1?'aplica':'aplicam'):'')+'</span>'+(rest?'<button class="textbtn" data-wait="'+i+'" aria-expanded="'+(waitPick===i)+'">'+rest+' a acompanhar</button>':'')+'</div>'+(waitPick===i?'<div class="inline-list">'+rowsInLine([...m.no,...m.missing],r=>r[4][i]===null?'Sem informação':'Sem uso no período')+'</div>':'')+'</article>';}).join('')+'</div></section>';
+}
+function renderJourney(){
+ const rs=scopeAll();
+ let filters='<div class="jfilters"><label>UF<select id="jUF"><option value="">Todas</option>'+ufCodes.map(x=>'<option '+(x===jUF?'selected':'')+'>'+x+'</option>').join('')+'</select></label><label>Etapa atual<select id="jStage"><option value="">Todas</option>'+stage.slice(1).map((s,i)=>'<option value="'+(i+1)+'" '+(jStage===String(i+1)?'selected':'')+'>'+s+'</option>').join('')+'</select></label></div>';
+ const pending=rs.filter(r=>r[3]<3);
+ return filters+stageCard(cohortAll().filter(r=>!jUF||r[2]===jUF))+'<div class="journey-stack">'+distribution(rs)+usageChart(rs)+'</div>'+jMatrix(rs)+(pending.length?'<section class="box jmatrix"><h2>Aguardando conexão</h2><div class="inline-list">'+rowsInLine(pending,r=>r[2]+' · '+(r[3]===1?'Aguardando primeiro contato':'Contato feito · instalação pendente'))+'</div></section>':'');
+}
+function renderDetail(r){
+ if(!r)return '';
+ const pupils=students().filter(x=>x.r[0]===r[0]);
+ const xdata=[
+  [new Set(pupils.map(x=>x.turma)).size+' turmas',pupils.length+' concluintes',[...new Set(pupils.map(x=>x.course))].join(' · ')],
+  [(healthVolume().find(x=>x.r[0]===r[0])?.count??0)+' utilizações registradas',(1+Number(r[0].slice(-3))%8)+' consultas','Conexão Saúde'],
+  ['1 oficina',(12+Number(r[0].slice(-3))%20)+' participantes','Registro da oficina'],
+  ['1 uso registrado','Sem contagem adicional','Guardiã'],
+  ['1 formação',(5+Number(r[0].slice(-3))%10)+' concluintes','Agente Comunitário de Energia'],
+  ['1 atividade cultural','Sem contagem adicional','Calendário Cultural']
+ ];
+ return '<section class="jdetail"><h3>'+r[1]+'</h3><p>'+r[0]+' · '+r[2]+' · '+names[month]+'</p><ul>'+fronts.map((f,i)=>'<li><strong>'+f+'</strong>'+(r[4][i]===1?'<span>'+xdata[i][0]+' · '+xdata[i][1]+'</span><small>'+xdata[i][2]+'</small>':'<span>'+status[r[4][i]]+'</span>')+'</li>').join('')+'</ul></section>';
+}
+const partnerNames=['CNS','COIAB','CONAQ','Demais parceiros'];
+const shortMonth={out:'OUT',nov:'NOV',dez:'DEZ'};
+const demoId=(prefix,i)=>prefix+'-'+shortMonth[month]+'-'+String(i+1).padStart(3,'0');
+function infraLedger(i){
+ const con=cohortAll().filter(r=>r[3]===3);
+ const partners=rows('infra').flatMap((r,a)=>Array(r[i+1]).fill(partnerNames[a]));
+ return partners.map((partner,n)=>{
+  const c=con[(n+(i-1)*23)%con.length];
+  return [demoId(['','KIT','MAN','OND'][i],n),c[1],c[0]+' · '+c[2]+' · '+partner+' · Concluído'];
+ });
+}
+function financeLedger(i){
+ const w=[.43,.31,.26],v=values('fin'),paid=distribute(v[0],w),plan=distribute(v[2],w),em=distribute(v[1],w);
+ return partnerNames.slice(0,3).map((name,n)=>{
+  const amount=[paid[n],em[n],plan[n],plan[n]-paid[n]][i];
+  return [demoId(['REG','EME','PRE','SAL'][i],n),name,fmt(amount,'R$')+' · '+['Pagamento regular confirmado','Pagamento emergencial confirmado','Repasse regular previsto','Saldo regular a pagar'][i]];
+ });
+}
+function healthVolume(){
+ const con=cohortAll().filter(r=>r[4][1]===1), total=values('saude')[0];
+ return con.map((r,i)=>({r,count:Math.floor(total/con.length)+(i<total%con.length?1:0)}));
+}
+function metricLedger(k,i){
+ if(k==='infra')return infraLedger(i);
+ if(k==='fin')return financeLedger(i);
+ if(k==='saude'&&i===0){
+  const events=healthVolume().flatMap(({r,count})=>Array.from({length:count},()=>r));
+  return events.map((r,n)=>[demoId('USO',n),r[1],r[0]+' · '+r[2]+' · '+demoDate(n)+' · Utilização registrada']);
+ }
+ if(k==='edu'){const ps=students();return classConfigs().map((c,n)=>[demoId('TUR',n),c.name,'Concluída em '+c.date+' · '+ps.filter(s=>s.turma===c.name).length+' concluintes']);}
+ const v=values(k)[i], labels=k==='saude'?['','','Formação em Saúde']:['Peça editorial','Campanha','Pauta'];
+ return Array.from({length:v},(_,n)=>[demoId(k==='saude'?'FOR':['PUB','CAM','PAU'][i],n),labels[i]+' '+String(n+1).padStart(2,'0'),k==='com'&&i===2?'Em produção':'Concluído']);
+}
+let dialogRows=[], dialogPage=0;
+function listDialog(kind){
+ const isJourney=page==='jornada', cnt=isJourney?scopeAll():cohortAll(), connected=cnt.filter(r=>r[3]===3);
+ let rows=connected, title='Comunidades conectadas';
+ if(kind==='pupils'){title='Concluintes de Educação';dialogRows=students().map(s=>[s.id,s.name,s.r[1]+' · '+s.turma+' · '+s.date]);}
+ else if(/^(infra|fin|edu|saude|com)-\d$/.test(kind)){
+  const [k,i]=kind.split('-');title=areas[k].metrics[i][0];dialogRows=metricLedger(k,+i);
+ }
+ else{
+  if(kind.startsWith('step-')){const i=Number(kind.split('-')[1]);rows=cohortAll().filter(r=>(!jUF||r[2]===jUF)&&r[3]>=i);title=['','Pedidos recebidos','Comunidades contatadas','Comunidades conectadas'][i];}
+  else if(/^(used|no|missing)-/.test(kind)){const [k,i]=kind.split('-');rows=measure(connected,+i)[k];title=fronts[+i]+' · '+({used:'Uso confirmado',no:'Sem uso',missing:'Sem informação'})[k];}
+  dialogRows=rows.map(r=>[r[0],r[1],r[2]+' · '+stage[r[3]]]);
+ }
+ document.getElementById('listTitle').textContent=title;
+ const input=document.getElementById('listSearch');input.value='';dialogPage=0;paintList('');
+ const dlg=document.getElementById('panelList');if(!dlg.open)dlg.showModal();input.focus();
+}
+const plain=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function paintList(q){
+ const found=dialogRows.filter(r=>plain(r.join(' ')).includes(plain(q.trim())));
+ const pages=Math.max(1,Math.ceil(found.length/25));dialogPage=Math.min(pages-1,Math.max(0,dialogPage));
+ const start=dialogPage*25, shown=found.slice(start,start+25);
+ document.getElementById('listCount').textContent=found.length+' de '+dialogRows.length+' registros · '+names[month];
+ document.getElementById('listItems').innerHTML=shown.map(r=>'<li><span>'+r[0]+'</span><strong>'+r[1]+'</strong><small>'+r[2]+'</small></li>').join('')||'<li>Nenhum registro encontrado.</li>';
+ document.getElementById('listPager').innerHTML=pages>1?'<span aria-live="polite">'+(start+1)+'–'+(start+shown.length)+' de '+found.length+'</span><div><button type="button" class="textbtn" data-lpage="prev" '+(dialogPage===0?'disabled':'')+'>Anterior</button><span>Página '+(dialogPage+1)+' de '+pages+'</span><button type="button" class="textbtn" data-lpage="next" '+(dialogPage===pages-1?'disabled':'')+'>Próxima</button></div>':'';
+}
+document.getElementById('listPager').addEventListener('click',e=>{
+ const b=e.target.closest('[data-lpage]');if(!b||b.disabled)return;
+ dialogPage+=b.dataset.lpage==='next'?1:-1;
+ paintList(document.getElementById('listSearch').value);
+ document.getElementById('panelList').scrollTop=0;
+ (document.querySelector('[data-lpage="'+b.dataset.lpage+'"]:not([disabled])')??document.querySelector('[data-lpage]:not([disabled])'))?.focus({preventScroll:true});
+});
+function drawPeriods(){
+ document.getElementById('yearButtons').innerHTML=[2026,2027].map(y=>'<button data-year="'+y+'" aria-pressed="'+(year===y)+'">'+y+'</button>').join('');
+ document.getElementById('monthButtons').innerHTML=monthList.map((m,i)=>'<button data-month="'+i+'" aria-pressed="'+(chosen===i)+'" class="'+(year===2026&&activeMonth[i]?'hasdata':'nodata')+'" title="'+(year===2026&&activeMonth[i]?'Amostra fictícia':'Sem dados')+'">'+m+'</button>').join('');
+}
+function resetCuts(){jUF='';jStage='';jPick='';groupPick='';waitPick=-1;jPageIndex=0;}
+
+function render(){drawPeriods();document.getElementById('app').dataset.area=page;const a=areas[page],cut=periods[month],v=values('infra');document.getElementById('nav').innerHTML=Object.entries(areas).map(([id,x])=>'<button data-open="'+id+'" aria-current="'+(id===page)+'"><i aria-hidden="true">'+x.icon+'</i>'+x.name+'</button>').join('');let html='<section class="hero"><small>'+names[month]+' · '+cut+' · Dados fictícios</small><h1>'+a.name+'</h1><p>'+a.desc+'</p></section>';
+if(year!==2026||!activeMonth[chosen]){document.getElementById('content').innerHTML='<section class="hero"><small>'+monthList[chosen]+' · '+year+'</small><h1>'+a.name+'</h1><p>'+a.desc+'</p></section><section class="box no-period"><h2>Sem dados para este período</h2><p>A prévia tem uma base fictícia de outubro a dezembro de 2026. Sem base disponível, nenhum valor é exibido como zero.</p></section>';return;}
+if(page==='geral'){html+='<section class="grid" aria-label="Indicadores por área">'+keys.map(k=>card(k,0,true)).join('')+'</section><div class="cols"><section class="box"><h2>Avanço no mês</h2>'+progress('infra',0,'Infra · Novas conexões')+progress('infra',1,'Infra · Energia')+progress('fin',0,'Financeiro · Repasse regular')+progress('edu',0,'Educação · Turmas')+progress('saude',0,'Saúde · Utilizações')+progress('com',0,'Comunicação · Publicações')+'</section><section class="box"><h2>Pontos de atenção</h2><div class="focus">'+focus('Infraestrutura · Energia',v[1]>=52?'Em acompanhamento':'Atenção',(65-v[1])+' kits de energia faltam para a meta do mês.',v[1]>=52?'neutral':'warn')+focus('Financeiro · Repasses','A conferir',fmt(values('fin')[3],'R$')+' de repasses regulares ainda a pagar.','warn')+focus('Educação · Turmas','Em acompanhamento',(12-values('edu')[0])+' turmas faltam para a meta do mês.','neutral')+focus('Comunicação · Calendário','Em andamento',values('com')[2]+' pautas em produção.','good')+'</div></section></div>'}
+else if(page==='jornada'){html+=renderJourney()}
+else{const titles={infra:'Realizado por organização',fin:'Repasses por organização',edu:'Resultados por curso',saude:'Resultados por frente',com:'Resultados por frente'};html+='<section class="grid detail" aria-label="Indicadores da área">'+a.metrics.map((_,i)=>card(page,i)).join('')+'</section><div class="detail-layout">'+trend(page)+metricsTable(page)+'</div><section class="box scroll"><h2>'+titles[page]+'</h2><p class="section-note">'+detail[page].by+'</p><table class="data-table '+(a.cols.length===5?'five':'')+'"><colgroup><col class="org">'+a.cols.slice(1).map(()=>'<col>').join('')+'</colgroup><thead><tr>'+a.cols.map(c=>'<th scope="col">'+c+'</th>').join('')+'</tr></thead><tbody>'+rows(page).map(r=>'<tr>'+r.map((x,i)=>i?'<td>'+x+'</td>':'<th scope="row">'+x+'</th>').join('')+'</tr>').join('')+'</tbody></table></section>'+decisions(page)}
+if(page==='geral'){html=html.replace('<div class="cols">',compactOverview()+'<div class="cols">')}document.getElementById('content').innerHTML=html;wireMetric();}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b){page=b.dataset.open;render();document.querySelector('nav [aria-current=true]').focus({preventScroll:true})}});
+document.addEventListener('change',e=>{if(e.target.id==='trendMetric'){trendIndex[page]=Number(e.target.value);render();document.getElementById('trendMetric').focus({preventScroll:true})}});
+
+
+document.addEventListener('change',e=>{if(['jUF','jStage'].includes(e.target.id)){if(e.target.id==='jUF')jUF=e.target.value;else jStage=e.target.value;jPick='';groupPick='';waitPick=-1;jPageIndex=0;const id=e.target.id;render();document.getElementById(id)?.focus();}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-community]');if(b){const id=b.dataset.community;jPick=jPick===id?'':id;render();document.querySelector('[data-community="'+id+'"]')?.focus({preventScroll:true});}});
+function wireMetric(){
+ const indices={infra:[0,1,2,3],fin:[0,1,2,3],edu:[0,1,2],saude:[0,1,2],com:[0,1,2]}[page];
+ if(!indices)return;
+ const cards=document.querySelectorAll('.grid.detail .card');
+ indices.forEach(i=>{const card=cards[i];if(!card)return;const b=document.createElement('button');b.className=card.className+' metriclist';b.dataset.list=listKind(page,i);b.style.cssText=card.style.cssText;b.innerHTML=card.innerHTML+'<span class="vs">Ver lista</span>';card.replaceWith(b);});
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-jpage]');if(!b||b.disabled)return;
+ jPageIndex+=b.dataset.jpage==='next'?1:-1;jPick='';render();
+ const dest=document.querySelector('[data-jpage="'+b.dataset.jpage+'"]:not([disabled])')??document.querySelector('[data-jpage]:not([disabled])');dest?.focus({preventScroll:true});
+});
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-year],[data-month],[data-list],[data-group],[data-wait]');if(!t)return;
+ if(t.dataset.list){listDialog(t.dataset.list);return;}
+ if(t.dataset.group!==undefined){groupPick=groupPick===t.dataset.group?'':t.dataset.group;render();document.querySelector('[data-group="'+t.dataset.group+'"]')?.focus({preventScroll:true});return;}
+ if(t.dataset.wait!==undefined){waitPick=waitPick===Number(t.dataset.wait)?-1:Number(t.dataset.wait);render();document.querySelector('[data-wait="'+t.dataset.wait+'"]')?.focus({preventScroll:true});return;}
+ if(t.dataset.year!==undefined)year=Number(t.dataset.year);else chosen=Number(t.dataset.month);
+ if(activeMonth[chosen])month=activeMonth[chosen];resetCuts();render();
+ const k=t.dataset.year!==undefined?'year':'month';document.querySelector('[data-'+k+'="'+t.dataset[k]+'"]')?.focus({preventScroll:true});
+});
+document.getElementById('listSearch').addEventListener('input',e=>{dialogPage=0;paintList(e.target.value)});
+render();
+</script></html>
